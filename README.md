@@ -191,6 +191,7 @@ Feedstock Maintainers
 * [@aakashmandavilli96](https://github.com/aakashmandavilli96/)
 * [@aws-brianxia](https://github.com/aws-brianxia/)
 * [@aws-jasakshi](https://github.com/aws-jasakshi/)
+* [@aws-jjyim](https://github.com/aws-jjyim/)
 * [@aws-pavankks](https://github.com/aws-pavankks/)
 * [@bhadrip](https://github.com/bhadrip/)
 * [@chad119](https://github.com/chad119/)
@@ -202,7 +203,4 @@ Feedstock Maintainers
 * [@nileshvd](https://github.com/nileshvd/)
 * [@sgganjo](https://github.com/sgganjo/)
 * [@varun196](https://github.com/varun196/)
-
-
-<!-- dummy commit to enable rerendering -->
 
